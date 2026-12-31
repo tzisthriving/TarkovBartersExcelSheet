@@ -1,2 +1,3 @@
-Download file
-Open in Excel
+1. Download file
+
+2. Open in Excel
